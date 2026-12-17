@@ -25,3 +25,5 @@
 - DTOs
 My first Git practice change.
 My first Git Practice change.
+## Project Description
+This project helps manage employees and their tasks efficiently.
